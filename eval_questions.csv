@@ -1,0 +1,20 @@
+question,expected_file
+"How does Avamar's source-based deduplication reduce network traffic during backup?",avamar-administration-guide-19-12-en-us.pdf
+"What is the difference between Avamar Data Store and Avamar Virtual Edition?",avamar-administration-guide-19-12-en-us.pdf
+"How does Avamar integrate with Data Domain as a backup target?",avamar-administration-guide-19-12-en-us.pdf
+"What does the Avamar checkpoint do, and how often should it run?",avamar-administration-guide-19-12-en-us.pdf
+"What is an HFS check and why is it important?",docu97051-en-dl1ljrd-original.pdf
+"How does Avamar garbage collection reclaim space?",avamar-administration-guide-19-12-en-us.pdf
+"What happens during the Avamar maintenance window?",avamar-administration-guide-19-12-en-us.pdf
+"How are backup retention and expiration policies configured in Avamar?",avamar-administration-guide-19-12-en-us.pdf
+"How does Avamar back up VMware virtual machines using image-level proxies?",avamar-administration-guide-19-12-en-us.pdf
+"How does file-level restore from an Avamar VMware image backup work?",avamar-administration-guide-19-12-en-us.pdf
+"How is Avamar replication configured between two grids?",avamar-administration-guide-19-12-en-us.pdf
+"What is the Avamar Management Console Server (MCS) responsible for?",avamar-administration-guide-19-12-en-us.pdf
+"How does Avamar encrypt data in flight and at rest?",avamar-administration-guide-19-12-en-us.pdf
+"Which application plug-ins does Avamar provide for databases such as SQL Server and Oracle?",avamar-administration-guide-19-12-en-us.pdf
+"How does Avamar back up NAS devices using NDMP?",avamar-administration-guide-19-12-en-us.pdf
+"What are the recommended steps to harden Avamar security?",avamar-administration-guide-19-12-en-us.pdf
+"How is Avamar server capacity monitored, and what happens when it gets too full?",avamar-administration-guide-19-12-en-us.pdf
+"How do you add a new client to Avamar and assign it to a backup policy?",avamar-administration-guide-19-12-en-us.pdf
+"How do you troubleshoot a failed Avamar backup job?",avamar-administration-guide-19-12-en-us.pdf
